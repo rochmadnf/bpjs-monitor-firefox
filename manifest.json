@@ -58,5 +58,12 @@
   "action": {
     "default_title": "BPJS Monitor",
     "default_popup": "popup/popup.html"
+  },
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "bpjs-monitor@rochmadnf.id",
+      "strict_min_version": "128.0"
+    }
   }
 }
