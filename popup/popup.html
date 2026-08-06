@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>BPJS Monitor</title>
+
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>BPJS Monitor</h1>
+        <span id="status" class="status offline"> Not Configured </span>
+      </header>
+
+      <form id="configForm">
+        <div class="field">
+          <label for="botToken"> Telegram Bot Token </label>
+
+          <input
+            id="botToken"
+            name="botToken"
+            type="password"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="123456789:AA..."
+            required
+          />
+        </div>
+
+        <div class="field">
+          <label for="chatId"> Telegram Chat ID </label>
+
+          <input
+            id="chatId"
+            name="chatId"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="-100xxxxxxxxxx"
+            required
+          />
+        </div>
+
+        <div class="field">
+          <label for="threadId"> Telegram Topic ID (optional)</label>
+
+          <input
+            id="threadId"
+            name="threadId"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="134xx"
+          />
+        </div>
+
+        <div class="checkbox">
+          <label>
+            <input id="enabled" type="checkbox" />
+
+            Enable Monitoring
+          </label>
+        </div>
+
+        <div class="checkbox">
+          <label>
+            <input id="sendAsDocument" type="checkbox" />
+
+            Send JSON as Document
+          </label>
+        </div>
+
+        <div class="checkbox">
+          <label>
+            <input id="debug" type="checkbox" />
+
+            Enable Debug Log
+          </label>
+        </div>
+
+        <div class="buttons">
+          <button id="btnSave" type="submit" class="primary">Save</button>
+
+          <button id="btnTest" type="button">Test Telegram</button>
+        </div>
+      </form>
+
+      <footer>
+        <small id="message"> Ready </small>
+      </footer>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
